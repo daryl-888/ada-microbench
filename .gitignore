@@ -1,0 +1,37 @@
+*.o
+*.out
+*.a
+*.so
+
+# Compiled binaries (no extension on Linux)
+benchmarks/exp1_memory_coalescing/coalesced
+benchmarks/exp1_memory_coalescing/stride2
+benchmarks/exp1_memory_coalescing/stride16
+benchmarks/exp1_memory_coalescing/random_access
+benchmarks/exp2_occupancy_ilp/matmul_sweep
+benchmarks/exp2_occupancy_ilp/ilp_variants
+
+# Nsight Compute reports
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+*.qdstrm
+*.nvvp
+
+# Data and results (committed selectively — never bulk)
+data/
+results/*.ncu-rep
+results/*.nsys-rep
+results/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
