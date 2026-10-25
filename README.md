@@ -4,6 +4,8 @@ A systematic microbenchmarking characterization of the NVIDIA Ada Lovelace archi
 (RTX 4070 Super, AD104) extending the Wong 2010 → Volkov 2010 → Jia 2018 lineage to
 Ada Lovelace consumer hardware.
 
+> **Work in progress:** no measurements collected yet. The CSV schemas in `results/`, the results sections in `paper/outline.md`, and `figures/` are scaffolds with placeholder values (e.g. `XX.X`) to be filled in with real data.
+
 ---
 
 ## Hardware
@@ -176,7 +178,6 @@ ada-microbench/
 ├── scripts/                      — run scripts and plotting
 ├── results/                      — ncu profiles and CSV data (gitignored except .gitkeep)
 ├── figures/                      — generated plots
-├── data/                         — raw CSV outputs (gitignored)
 ├── notes/                        — hypotheses, experiment log, observations
 └── paper/                        — outline and references
 ```
